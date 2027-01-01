@@ -8491,6 +8491,14 @@
     "featured": false
   },
   {
+    "name": "BinaryTap Split CSV Files",
+    "url": "https://binarytap.com/tools/split-csv",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Split a CSV file by column value into separate files, keeping headers and leading zeros, directly in your browser.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
